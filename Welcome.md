@@ -1,1 +1,0 @@
-This tool offers some basic analysis on your survey data, which will be described in more further details on the other available wiki pages.
