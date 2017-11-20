@@ -1,9 +1,10 @@
 ## Anchoring
-Basically this effect describes the tendency that a user selects the same answer option like he/she did before. For example if the user selects the last answering option (strongly disagree) there is a high possibility that the next answer will be the same (Hitczenko, M. (2013). Modeling anchoring effects in sequential Likert scale questions (No. 13-15). Working Papers, Federal Reserve Bank of Boston). This circumstance can have a negative input for the data quality.
+Basically this effect describes the tendency that a user selects the same answer option like he/she did before. For example if the user selects the last answering option (strongly disagree) there is a high possibility that the next answer will be the same (Hitczenko, M. (2013). This circumstance can have a negative input for the data quality.
  
 ## Priming
 The definition of the priming effect is almost identically to the anchoring effect with the exception of the user will choose the first answering option (strongly agree) instead of the last one.
-Don’t know answers
+
+## Don’t know answers
 Given these answering options, some respondents tend to just select “don’t know” to avoid thinking about the question and select the easiest answer. Therefore respondents who will frequently choose this answer option can lead to poor data quality (Zhang, C., & Conrad, F. (2014, July). Speeding in web surveys: The tendency to answer very fast and its association with straightlining. In Survey Research Methods (Vol. 8, No. 2, pp. 127-135).
  
 ## Conflicting answers
