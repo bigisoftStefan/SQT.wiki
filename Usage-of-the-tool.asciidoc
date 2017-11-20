@@ -1,1 +1,7 @@
-Test Test
+At first glance the tool offers an end user administration, an overview of the available online surveys, a more detailed view on the online survey composed of an overall view about the respondent actions and the quality score and a more detailed view including the possibility to disable responses from further statistical computation. Furthermore the end user has the opportunity to compare two online surveys to get a quick overview about the differences in terms of quality and to set different priorities for the different kinds of non respondent behaviour.
+ 
+End User Administration
+Before the end user can use the software product for his/her purpose the end user has to perform a registration process. Thereafter the end user has the opportunity to use all features of the software product. Furthermore there is the possibility to set a new user password or if the end user has forgotten his/her password a forgotten password function would be available if needed.
+ 
+Available Online Surveys
+After the end user’s successful login he/she will be redirected to the available online survey view.
