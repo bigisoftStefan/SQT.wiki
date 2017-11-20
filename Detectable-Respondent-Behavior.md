@@ -5,7 +5,7 @@ Basically this effect describes the tendency that a user selects the same answer
 The definition of the priming effect is almost identically to the anchoring effect with the exception of the user will choose the first answering option (strongly agree) instead of the last one.
 
 ## Don’t know answers
-Given these answering options, some respondents tend to just select “don’t know” to avoid thinking about the question and select the easiest answer. Therefore respondents who will frequently choose this answer option can lead to poor data quality (_Zhang, C., & Conrad, F. (2014, July_).Speeding in web surveys: The tendency to answer very fast and its association with straightlining. In Survey Research Methods (Vol. 8, No. 2, pp. 127-135)_.
+Given these answering options, some respondents tend to just select “don’t know” to avoid thinking about the question and select the easiest answer. Therefore respondents who will frequently choose this answer option can lead to poor data quality (_Zhang, C., & Conrad, F. (2014, July).Speeding in web surveys: The tendency to answer very fast and its association with straightlining. In Survey Research Methods (Vol. 8, No. 2, pp. 127-135)_.
  
 ## Conflicting answers
 These answers will be detected with the help of so called trap questions to verify if the respondent is trustworthy. For example one question asks the respondent whether he/she is a vegetarian and the answers which was given is yes. Another questions asks the respondent whether he/she likes steaks and the given answer is also yes, then this will be detected as a conflicting answer. Such a respondent behaviour can lead to a very low data integrity. 
