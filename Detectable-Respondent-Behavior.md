@@ -18,10 +18,7 @@ Speeding describes a behaviour where respondents rush through the survey without
 Therefore, with decreasing response times (below the median) the index value will decrease. Based on the speed- ing index survey administrators and analysts can define a specific threshold for speeding detection.
 
 ## Straight lining
-The respondent always selects the same answer option on a question matrix despite the fact, that different answers would be needed for different questions. Furthermore a connection to speeding can be made, therefore also straight lining is an indication for low data quality _(Zhang, C., & Conrad, F. (2014, July). Speeding in web surveys: The tendency to answer very fast and its association with straightlining. In Survey Research Methods (Vol. 8, No. 2, pp. 127-135)_.
-
-## Patterns
-The respondent selects the answers in an ascending or descending style, which results in a so-called ‘Christmas Tree’.
+Straightlining analysis detects a behavioural pattern where respondents select the same response option consecutively when presented with several questions and identical response scales. A series of consecutive response options on identical scales on a single page is required for straightlining detection. The LongString index is defined as the longest string of the same response category on a single page and various cut off thresholds for the LongString index have been proposed (J. A. Johnson, “Ascertaining the validity of individual protocols from web-based personality inventories,” Journal of research in personal- ity, vol. 39, no. 1, pp. 103–129, 2005.). There- fore the presented tool allows survey administrators and analysts to define a threshold of their own choosing for straightlining detection. In addition to general straightlining, the presented tool detects and highlights two specific variants of straightlining: left edge straightlining and right edge straightlining, where a number of consecutive responses are detected in the left-most or right-most column in the response grid.
  
 ## Premature Termination 
 The tool detects whether a respondent has fully completed the survey or abandoned it prematurely. This measure is calculated as the percentage of incomplete responses in relation to the total number of responses to the survey.
