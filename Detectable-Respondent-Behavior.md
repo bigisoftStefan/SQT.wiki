@@ -12,7 +12,9 @@ These answers will be detected with the help of so called trap questions to veri
 
 ## Speeding
 Speeding describes a behaviour where respondents rush through the survey without taking the time to carefully answer the questions. Speeding is measured by our tool as described in (M. Steinbrecher, J. Roßmann, and M. Bergmann, “The short-term campaign panel of the german longitudinal election study 2009: Design, implementation, data preparation, and archiving; version 5.0. 0,” 2015.) and represented as an index. This index value ranges from 0 (speeding) to 1 (no speeding) and is calculated as follows: In a first step, the median of the duration of all respondents who completed the whole survey is calculated. To dismiss runaway values the top 5 percent quantile is excluded for calculating the median. For respondents who have a respond time between the median and the top 5 percent quantile an index value of 1 will be assigned. For respond times between one second and the median, the index value is calculated by dividing time (in seconds) through the median:
-    Speeding Index: Is = TRespondent/TMedian
+
+     Speeding Index: Is = TRespondent/TMedian
+
 Therefore, with decreasing response times (below the median) the index value will decrease. Based on the speed- ing index survey administrators and analysts can define a specific threshold for speeding detection.
 
 ## Straight lining
