@@ -19,5 +19,5 @@ The respondent always selects the same answer option on a question matrix despit
 ## Patterns
 The respondent selects the answers in an ascending or descending style, which results in a so-called ‘Christmas Tree’.
  
-## Survey completion
-The respondent doesn’t complete the online survey and therefore this data has not the same expressiveness than the data of an respondent who completed the whole survey. 
+##Premature Termination. 
+The tool detects whether a respondent has fully completed the survey or abandoned it prematurely. This measure is calculated as the percentage of incomplete responses in relation to the total number of responses to the survey.
