@@ -32,5 +32,5 @@ Figure 2.Survey overview.
 ## Survey Details
 If the end user wants a more detailed view on the respondent behaviour of the current online survey there is the possibility to switch to the details view (see Figure 3). In this view each respondent data is listed in a more detailed view and in addition he/she gets the information of the respondent action for the current data by clicking on the details button. With the help of the evaluated checkbox the end user has the opportunity to dismiss a respondent data from the calculation of the quality score and after the selection process the quality score will be recalculated based on the actual data set. 
 
-![Survey details](https://github.com/bigisoftStefan/SQT/blob/master/survey_detailes.jpeg)
+![Survey details](https://github.com/bigisoftStefan/SQT/blob/master/survey_details.jpeg)
 Figure 3. Survey details view.
