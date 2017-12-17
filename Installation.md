@@ -112,3 +112,6 @@ Add the following code at the bottom of the file:
 	
 </script>
 ```
+
+## Step 4 | Setting up the MYSQL Database
+Set up a mysql database and insert the schema of the tables which can be found [here](https://github.com/bigisoftStefan/SQT/blob/master/7368952db4.sql).
