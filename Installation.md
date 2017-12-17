@@ -19,10 +19,12 @@ After the online survey was successfully installed via Lime Survey, the next ste
 Now it is time to define in the generated Lime Survey files, which events should be tracked by Piwik to enable a further analysis of this data. The files which should be manipulated can be find in the directory of the online survey (name_of_the_onlineSurvey/templates/default/views). In this sub directory a lot of .pstl files can be found.
 ### Surveylist.pstl
 Add the following code at the bottom of the file:
-`<script>
+```javascript
+<script>
 	// Sets a new user ID when opeining the online survey
 	var uniqid = Date.now();
 	_paq.push(['setUserId', uniqid + ""]);
-</script>` 
+</script>
+```
 
 ### 
