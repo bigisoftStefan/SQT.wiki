@@ -3,8 +3,8 @@
 * Piwik Analytics 3.2 (or better)
 * My SQL data base
 * PHP 7.1 or newer
-* Bootstrap
-* PHP Mailer
+* Bootstrap 3.3.7
+* PHP Mailer 5.2.22
 
 # Installation Process of the SQT
 ## Step 1 | Configure the Online Survey
