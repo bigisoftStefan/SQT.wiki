@@ -115,3 +115,18 @@ Add the following code at the bottom of the file:
 
 ## Step 4 | Setting up the MYSQL Database
 Set up a mysql database and insert the schema of the tables which can be found [here](https://github.com/bigisoftStefan/SQT/blob/master/7368952db4.sql).
+
+## Step 5 | Creating the Config.php File
+The config.php file must be created and the following variables must be defined:
+```php
+<?php
+    define ( 'MYSQL_HOST',      'xxx');
+    define ( 'MYSQL_BENUTZER',  'xxx');
+    define ( 'MYSQL_KENNWORT',  'xxx');
+    define ( 'MYSQL_DATENBANK', 'xxx');
+    define ( 'SMTP_HOST',	'xxx');
+    define ( 'SMTP_USER',	'xxx');
+    define ( 'SMTP_PWD',	'xxx');
+    define ( 'PWD_CHAR', 	'xxx');
+?>
+```
