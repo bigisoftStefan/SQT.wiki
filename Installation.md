@@ -40,17 +40,17 @@ Add the following code at the bottom of the file:
 		
 		for( i = 0; i < radios.length; i++ ) 
 		{
-        	if( radios[i].checked ) 
-			{
-            	answers = answers + radios[i].value + ";";
-        	}
-    	}
+        	    if( radios[i].checked ) 
+		    {
+            	        answers = answers + radios[i].value + ";";
+        	    }
+    	        }
     	
-    	return answers;
-    }
+    	       return answers;
+        }
     
-    function check_list()
-    {
+        function check_list()
+        {
 	 	var lists = document.getElementsByTagName("select");	 	
 	 	var answer = lists[0].value + ";";
 		
@@ -79,30 +79,32 @@ Add the following code at the bottom of the file:
 	$("#movenextbtn").on("click",function() {
 		if(document.getElementsByClassName("radio").length > 0)
 		{
-			_paq.push(['trackEvent', 'Answering', document.getElementsByTagName('p')[0].innerHTML, check_radios()]);
+			_paq.push(['trackEvent', 'Answering', document.getElementsByTagName('p')[0].innerHTML, 
+                        check_radios()]);
 		}
 		else if(document.getElementsByTagName("select").length > 0)
 		{
-			_paq.push(['trackEvent', 'Answering', document.getElementsByTagName('p')[0].innerHTML, check_list()]);
+			_paq.push(['trackEvent', 'Answering', document.getElementsByTagName('p')[0].innerHTML, 
+                        check_list()]);
 		}
 		else if(document.getElementsByTagName("textarea").length > 0)
 		{
-			_paq.push(['trackEvent', 'Answering', document.getElementsByTagName('p')[0].innerHTML, check_textarea()]);	
+			_paq.push(['trackEvent', 'Answering', document.getElementsByTagName('p')[0].innerHTML, 
+                        check_textarea()]);	
 		}
 		else if($('input:text').length > 0)
 		{
-			_paq.push(['trackEvent', 'Answering', document.getElementsByTagName('p')[0].innerHTML, check_text()]);
+			_paq.push(['trackEvent', 'Answering', document.getElementsByTagName('p')[0].innerHTML, 
+                        check_text()]);
 		}
 		
-		});
+	});
 		
 	// Submits the answers to lime survey and therefore completes the survey
 	$("#movesubmitbtn").on("click",function() {
 		_paq.push(['trackEvent', 'Answering', document.getElementsByTagName('p')[0].innerHTML, check_textarea()]);
 		_paq.push(['trackEvent', 'Survey Completion', 'Complete', 'TRUE']);
-		
-			
-		});
+	});
 	
 	// Completed is false
 	$("#clearallbtnlink").on("click",function() {
