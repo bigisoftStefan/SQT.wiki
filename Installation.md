@@ -17,6 +17,7 @@ After the online survey was successfully installed via Lime Survey, the next ste
 
 ## Step 3 | Define the Events for Tracking by Piwik
 Now it is time to define in the generated Lime Survey files, which events should be tracked by Piwik to enable a further analysis of this data. The files which should be manipulated can be find in the directory of the online survey (name_of_the_onlineSurvey/templates/default/views). In this sub directory a lot of .pstl files can be found.
+
 ### Surveylist.pstl
 Add the following code at the bottom of the file:
 ```javascript
@@ -26,5 +27,86 @@ Add the following code at the bottom of the file:
 	_paq.push(['setUserId', uniqid + ""]);
 </script>
 ```
-
-### 
+### Navigator.pstl
+Add the following code at the bottom of the file:
+```javascript
+<script>
+	
+	// Getting all radio buttons and their value for futher analysis
+	function check_radios()
+	{
+		var radios = document.getElementsByClassName("radio");
+		var answers = "";
+		
+		for( i = 0; i < radios.length; i++ ) 
+		{
+        	if( radios[i].checked ) 
+			{
+            	answers = answers + radios[i].value + ";";
+        	}
+    	}
+    	
+    	return answers;
+    }
+    
+    function check_list()
+    {
+	 	var lists = document.getElementsByTagName("select");	 	
+	 	var answer = lists[0].value + ";";
+		
+	 	return answer;
+	}
+	
+	function check_text()
+	{
+		var elements = $('input:text');
+		var answers = elements[0].value;
+		
+		return answers;
+	}
+	
+	function check_textarea()
+	{
+		var text_area = document.getElementsByTagName("textarea");
+		var answer = text_area[0].value;
+		
+		return answer;
+	}
+	
+		
+	_paq.push(['trackPageView']);
+	// Save the answers in piwik as an event
+	$("#movenextbtn").on("click",function() {
+		if(document.getElementsByClassName("radio").length > 0)
+		{
+			_paq.push(['trackEvent', 'Answering', document.getElementsByTagName('p')[0].innerHTML, check_radios()]);
+		}
+		else if(document.getElementsByTagName("select").length > 0)
+		{
+			_paq.push(['trackEvent', 'Answering', document.getElementsByTagName('p')[0].innerHTML, check_list()]);
+		}
+		else if(document.getElementsByTagName("textarea").length > 0)
+		{
+			_paq.push(['trackEvent', 'Answering', document.getElementsByTagName('p')[0].innerHTML, check_textarea()]);	
+		}
+		else if($('input:text').length > 0)
+		{
+			_paq.push(['trackEvent', 'Answering', document.getElementsByTagName('p')[0].innerHTML, check_text()]);
+		}
+		
+		});
+		
+	// Submits the answers to lime survey and therefore completes the survey
+	$("#movesubmitbtn").on("click",function() {
+		_paq.push(['trackEvent', 'Answering', document.getElementsByTagName('p')[0].innerHTML, check_textarea()]);
+		_paq.push(['trackEvent', 'Survey Completion', 'Complete', 'TRUE']);
+		
+			
+		});
+	
+	// Completed is false
+	$("#clearallbtnlink").on("click",function() {
+		_paq.push(['trackEvent', 'Survey Completion', 'Complete', 'FALSE']);});	
+	
+</script>
+```
