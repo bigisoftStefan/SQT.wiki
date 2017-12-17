@@ -6,4 +6,6 @@
 * Bootstrap
 * PHP Mailer
 
-# 
+# Installation Process of the SQT
+## Step 1 | Configure the Online Survey
+In our example the online survey will be created with the free tool [Lime Survey](https://www.limesurvey.org/de/)
