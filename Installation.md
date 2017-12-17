@@ -14,3 +14,15 @@ In our example the online survey will be created with the free tool [Lime Survey
 
 ## Step 2 | Installation of Piwik
 After the online survey was successfully installed via Lime Survey, the next step is to install Piwik. The analytic tool can be downloaded for free from this [page](https://piwik.org). It is recommended to use the self hosting solution and the sub directory for the installation should be /analytic.
+
+## Step 3 | Define the Events for Tracking by Piwik
+Now it is time to define in the generated Lime Survey files, which events should be tracked by Piwik to enable a further analysis of this data. The files which should be manipulated can be find in the directory of the online survey (name_of_the_onlineSurvey/templates/default/views). In this sub directory a lot of .pstl files can be found.
+### Surveylist.pstl
+Add the following code at the bottom of the file:
+`<script>
+	// Sets a new user ID when opeining the online survey
+	var uniqid = Date.now();
+	_paq.push(['setUserId', uniqid + ""]);
+</script>` 
+
+### 
