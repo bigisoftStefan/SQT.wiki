@@ -116,7 +116,16 @@ Add the following code at the bottom of the file:
 ## Step 4 | Setting up the MYSQL Database
 Set up a mysql database and insert the schema of the tables which can be found [here](https://github.com/bigisoftStefan/SQT/blob/master/7368952db4.sql).
 
-## Step 5 | Creating the Config.php File
+## Step 5 | Installing Bootstrap
+The actual version of Bootstrap can be downloaded from [here](https://getbootstrap.com) and the css file from this repository should be copied into bootstrap/css/custom.css.
+
+## Step 6 | Installing PHPMailer
+PHP Mailer can be downloaded from [here](https://github.com/PHPMailer/PHPMailer) and there is also the installation process described.
+
+## Step 7 | Copy all PHP Files on the Web Server
+Copy all php files from the current repository on your web server.
+
+## Step 8 | Creating the Config.php File
 The config.php file must be created and the following variables must be defined:
 ```php
 <?php
