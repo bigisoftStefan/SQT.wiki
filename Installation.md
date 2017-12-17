@@ -9,3 +9,4 @@
 # Installation Process of the SQT
 ## Step 1 | Configure the Online Survey
 In our example the online survey will be created with the free tool [Lime Survey](https://www.limesurvey.org/de/). In the documentation section of this tool there are a lot of hints how to set up an online survey. To get an easy integration for the analytic tool Piwik it is essential to include the open source add on from [Steven Cohen](https://github.com/SteveCohen/Piwik-for-Limesurvey) to the Lime Survey Plugin-Manager (see Figure below).
+![](https://github.com/bigisoftStefan/SQT/blob/master/PluginManager.jpeg)
