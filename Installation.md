@@ -139,3 +139,11 @@ The config.php file must be created and the following variables must be defined:
     define ( 'PWD_CHAR', 	'xxx');
 ?>
 ```
+
+## Step 9 | Final Source Tree
+As an overview the final source tree must look like this:
+/PHPMailer
+/JScript
+/bootstrap
+/analytic
+All PHP Files
